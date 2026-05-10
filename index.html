@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Creative Weather App</title>
+
+  <!-- GOOGLE FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- BACKGROUND CIRCLES -->
+  <div class="circle one"></div>
+  <div class="circle two"></div>
+
+  <!-- MAIN CONTAINER -->
+  <div class="container">
+
+      <!-- TOP -->
+      <div class="top-section">
+
+          <h1>Weather App</h1>
+          <p>Beautiful Real-Time Weather Forecast</p>
+
+          <!-- SEARCH -->
+          <div class="search-box">
+
+              <input
+              type="text"
+              id="city"
+              placeholder="Search city...">
+
+              <button onclick="getWeather()">
+                  <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+
+          </div>
+
+      </div>
+
+      <!-- WEATHER CARD -->
+      <div class="weather-card">
+
+          <div class="weather-main">
+
+              <img
+              id="weather-icon"
+              src="https://cdn-icons-png.flaticon.com/512/1163/1163661.png">
+
+              <h2 id="temp">--°C</h2>
+
+              <h3 id="city-name">Search Your City</h3>
+
+              <p id="description">Weather Condition</p>
+
+          </div>
+
+          <!-- DETAILS -->
+          <div class="details">
+
+              <div class="detail-card">
+                  <i class="fa-solid fa-water"></i>
+                  <span>Humidity</span>
+                  <h4 id="humidity">--%</h4>
+              </div>
+
+              <div class="detail-card">
+                  <i class="fa-solid fa-wind"></i>
+                  <span>Wind</span>
+                  <h4 id="wind">-- km/h</h4>
+              </div>
+
+          </div>
+
+      </div>
+
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
